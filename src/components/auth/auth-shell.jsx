@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function AuthShell({ title, subtitle, children, footer }) {
   return (
-    <main className="grid min-h-screen lg:grid-cols-2">
+    <div className="grid min-h-[calc(100vh-4rem)] lg:grid-cols-2">
       <section className="hidden flex-col justify-between bg-emerald-900 p-10 text-emerald-50 lg:flex">
         <Link href="/" className="text-2xl font-semibold tracking-tight">
           Shohayota
@@ -31,6 +31,6 @@ export default function AuthShell({ title, subtitle, children, footer }) {
           <p className="text-center text-sm text-muted-foreground">{footer}</p>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
