@@ -104,7 +104,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-emerald-900 py-6 text-center text-sm text-emerald-200/70">
-          © {new Date().getFullYear()} Shohayota. All rights reserved.
+                    © 2026 Shohayota. All rights reserved.
         </div>
       </div>
     </footer>
