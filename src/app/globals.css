@@ -128,3 +128,18 @@
     @apply font-sans;
   }
 }
+:root {
+  --primary: oklch(0.44 0.1 158);
+  --primary-foreground: oklch(0.98 0.01 160);
+  --ring: oklch(0.55 0.1 158);
+  --accent: oklch(0.96 0.03 160);
+  --accent-foreground: oklch(0.3 0.06 158);
+}
+
+.dark {
+  --primary: oklch(0.72 0.14 160);
+  --primary-foreground: oklch(0.2 0.04 160);
+  --ring: oklch(0.6 0.1 158);
+  --accent: oklch(0.3 0.04 160);
+  --accent-foreground: oklch(0.96 0.02 160);
+}
