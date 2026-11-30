@@ -1,5 +1,8 @@
+import { Suspense } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Toaster } from "@/components/ui/sonner";
+import AuthToast from "@/components/auth/auth-toast";
 
 const geistSans = Geist({
   variable: "--font-sans",
@@ -22,7 +25,13 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}
     >
-      <body>{children}</body>
+      <body>
+        {children}
+        <Toaster position="top-center" richColors />
+        <Suspense fallback={null}>
+          <AuthToast />
+        </Suspense>
+      </body>
     </html>
   );
 }
