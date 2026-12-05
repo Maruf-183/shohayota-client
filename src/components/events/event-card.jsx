@@ -13,7 +13,7 @@ export default function EventCard({ event }) {
 
   return (
     <Card className="flex h-full flex-col gap-0 overflow-hidden py-0">
-      <div className="relative aspect-[16/10] w-full bg-muted">
+            <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
         {imageFailed ? (
           <div className="flex h-full items-center justify-center text-muted-foreground">
             <ImageOff size={32} />
@@ -22,7 +22,8 @@ export default function EventCard({ event }) {
           <img
             src={event.thumbnail}
             alt={event.title}
-            className="h-full w-full object-cover"
+            referrerPolicy="no-referrer"
+            className="absolute inset-0 h-full w-full object-cover"
             onError={() => setImageFailed(true)}
           />
         )}
