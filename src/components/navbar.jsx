@@ -62,7 +62,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
-        <Link href="/" className="text-xl font-semibold tracking-tight text-primary">
+        <Link href="/" className="text-2xl font-semibold tracking-tight text-primary">
           Shohayota
         </Link>
 
